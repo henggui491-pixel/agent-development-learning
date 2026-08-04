@@ -1,0 +1,14 @@
+[
+  {
+    "book_id": 1,
+    "title": "python",
+    "author": "a",
+    "is_borrowed": false
+  },
+  {
+    "book_id": 2,
+    "title": "java",
+    "author": "b",
+    "is_borrowed": false
+  }
+]
